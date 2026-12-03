@@ -1,0 +1,23 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/RoqueDJ/epg/refs/heads/master/general.xml"
+#EXTINF:-1 tvg-id="TelemundoPuertoRico" tvg-name="Telemundo Puerto Rico" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg" tvg-country="PR" group-title="General",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
+#EXTINF:-1 tvg-id="WAPATV41" tvg-name="WAPA-TV 4.1" tvg-logo="https://bloximages.newyork1.vip.townnews.com/wapa.tv/content/tncms/custom/image/79a4241c-6b6f-11ed-8535-d7ad7532028c.png" tvg-country="PR" group-title="General;Not 24/7",WAPA-TV 4.1
+https://wapa.hostless.app/WAPA-TV-4-1.m3u8
+#EXTINF:-1 tvg-id="TeleOnce" tvg-name="TeleOnce" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Teleonce_Logo_2021_%28cropped%29.svg/960px-Teleonce_Logo_2021_%28cropped%29.svg.png" tvg-country="PR" group-title="General",TeleOnce
+https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="WIPRTV61" tvg-name="WIPR-TV 6.1" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjG27Z7AkwkZ_CyVMfhW993SHtyRssiGzdYnLgjSupExiJoO1iFYSLy-qLcGwPIL7Vs19z6E7QsZVwPVvwCKnhTEc-UuTn-CYpUy1Cj6M5emOXdtcBj-RS5pX1wBp8WQdA5SYokmE0UGsa6FWSTynl9Mp-_UET-FvbYy5dTtHha2uJhxyIdUKLdqgUhUNU/s929/WIPR%20TV%20-%20Canal%206.png" tvg-country="PR" group-title="General",WIPR-TV 6.1
+https://ott3.streann.com/loadbalancer/services/public/channels-secure/6273ffeae4b037870081ff51/playlist.m3u8
+#EXTINF:-1 tvg-id="Punto2" tvg-name="Punto 2" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAzYK-HQg7L0jkh0vIDGxF9_DUeAPv63ra3_f7LTtkaJh9CQOUnYRr7m0VA3xhERZnnizk7HrovzrverljlfhtDcB_dukuCmUwzu_RXaD_41O6YPZMSssu28Vq54Z83t6TpKeUyFvcrdgfc7GBhSXxFFT4VKjZgkqRZ4Y5BL4LxSBomyxvSulAUaRj9u4/s3116/Punto%202%20-%20Logo%20blanco.png" tvg-country="PR" group-title="General",Punto 2
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master_720.m3u8
+#EXTINF:-1 tvg-id="WAPADeportes" tvg-name="WAPA Deportes" tvg-logo="https://bloximages.newyork1.vip.townnews.com/wapa.tv/content/tncms/custom/image/128579b4-6ac2-11ed-8535-d36612803c67.png" tvg-country="PR" group-title="Sports;Not 24/7",WAPA Deportes
+https://wapa.hostless.app/WAPA-TV-4-2.m3u8
+#EXTINF:-1 tvg-id="SistemaTV" tvg-name="Sistema TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/dd/WMTJ_2023.png" tvg-country="PR" group-title="General;Education",Sistema TV
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://proxy.drm.pbs.org/license/widevine/df0ab4fc-d981-4dd8-bf30-e993967602bd-hls
+https://wmtjdt.lls.pbs.org/lls/wmtjdt/wmtjdt-hls-drm/hls-drm.m3u8
+#EXTINF:-1 tvg-id="WMTJDT2" tvg-name="WMTJ-DT2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/500px-PBS_Kids_logo_%282022%29.svg.png" tvg-country="PR" group-title="Education",WMTJ-DT2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://proxy.drm.pbs.org/license/widevine/est-cmaf-hls
+https://livestream.pbskids.org/v1/master/afde4238821a08932ac8931c7b3e89adcbe90300/pbskids-prod-hls/032fe7044cff4097b6bedd1819392046/c75a7e79204e539d/est-cmaf-hls-drm.m3u8?ads.station_id=b1464952-9a9b-4
