@@ -1,3 +1,5 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Space" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",Space
 http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 tvg-name="A3Cine" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Atrescine_logo.svg/960px-Atrescine_logo.svg.png",A3Cine
+http://138.59.177.78:9999/play/a0fv/index.m3u8
